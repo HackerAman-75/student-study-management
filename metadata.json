@@ -1,0 +1,6 @@
+{
+  "name": "AcademiaFlow",
+  "description": "A premium, AI-powered study management system for students featuring Pomodoro timers, progress tracking, and smart study analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Productivity Tips", "Study Analytics", "Pomodoro Timer", "Task Management"]
+}
